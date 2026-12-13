@@ -5,8 +5,8 @@
 ARG NODE_VERSION=23.10.0
 ARG ZSTD_VERSION=1.5.7
 
-ARG GODBOLT_REMOTE=https://github.com/compiler-explorer/compiler-explorer.git
-ARG GODBOLT_SHA=cdb2a65efce996ebf83c36542e8be91f8a598fb1
+ARG GODBOLT_REMOTE=https://github.com/Devsh-Graphics-Programming/compiler-explorer.git
+ARG GODBOLT_SHA=2fcddf57f0d0b1f797cf259b4879df92aa700782
 
 ARG IMPL_GIT_VERSION=2.48.1
 ARG IMPL_ARTIFACTS_DIR="C:\artifacts"
